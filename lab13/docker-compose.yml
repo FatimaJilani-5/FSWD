@@ -32,7 +32,7 @@ services:
       PORT: 3000
     ports:
       - "3000:3000"
-    command: sh -c "npx prisma db push && node dist/src/main"
+    command: sh -c "npx prisma db push && node dist/prisma/seed.js && node dist/src/main"
 
   frontend:
     build:
